@@ -32,6 +32,8 @@ name = "actionlint"
 
 [[plugin]]
 name = "prettier"
+package_file = "package.json"
+package_filters = ["prettier","prettier-plugin-astro","prettier-plugin-svelte"]
 
 [[plugin]]
 name = "ripgrep"
